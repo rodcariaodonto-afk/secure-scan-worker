@@ -1,0 +1,12 @@
+{
+  "name": "secure-scan-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  }
+}
